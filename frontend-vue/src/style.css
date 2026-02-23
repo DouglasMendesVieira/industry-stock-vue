@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  background: #0f172a;
+  font-family: Inter, system-ui, sans-serif;
+  color: white;
+}
+
+select {
+  background-color: #0f172a;
+  color: white;
+}
+
+select option {
+  background-color: #0f172a;
+  color: white;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
